@@ -163,7 +163,15 @@ h1 {
 dl { margin-top: 1.5rem; max-width: 44em; display: grid; grid-template-columns: 12em 1fr; gap: 0.5rem 1rem; }
 
 .prototype-label { margin-top: 2rem; font-size: inherit; }
-.prototype { margin-top: 0.5rem; width: min(100%, calc(58svh * 16 / 9)); aspect-ratio: 16 / 9; background: #0003; }
+/* One or two prototype videos in a row, all the same height, each at its own proportions.
+   Flex grows each video by its ratio; the row stops growing when they reach 58svh in height. */
+.prototypes {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  width: min(100%, calc(58svh * var(--ratios) + 1rem * (var(--count) - 1)));
+}
+.prototype { flex: var(--ratio) 1 0; min-width: 0; aspect-ratio: var(--ratio); background: #0003; }
 .group { margin-top: 1.5rem; }
 
 /* Phones: the text and the video take the whole width */

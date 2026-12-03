@@ -46,7 +46,7 @@ function renderMoment({ time, text }) {
 function renderProject(project) {
   const article = clone("project-template");
   const video = article.querySelector(".film");
-  const prototype = article.querySelector(".prototype");
+  const prototypes = article.querySelector(".prototypes");
   const shots = article.querySelector(".shots");
 
   article.id = project.id;
@@ -86,11 +86,26 @@ function renderProject(project) {
   });
   if (!project.products.length) shots.remove();
 
-  if (project.prototype) {
-    prototype.src = project.prototype;
-    prototype.setAttribute("aria-label", `Prototype of ${project.title}`);
-  } else {
-    prototype.remove();
+  // Prototype videos keep their own proportions (screen recordings can be vertical).
+  // The row knows the sum of the ratios so that two videos share the same height.
+  const ratios = project.prototypes.map(({ width, height }) => width / height || 16 / 9);
+  project.prototypes.forEach(({ src, poster }, index) => {
+    const prototype = document.createElement("video");
+    prototype.className = "prototype";
+    prototype.src = src;
+    if (poster) prototype.poster = poster;
+    prototype.controls = true;
+    prototype.playsInline = true;
+    prototype.preload = "none";
+    prototype.style.setProperty("--ratio", ratios[index]);
+    const number = project.prototypes.length > 1 ? ` ${index + 1}` : "";
+    prototype.setAttribute("aria-label", `Prototype of ${project.title}${number}`);
+    prototypes.append(prototype);
+  });
+  prototypes.style.setProperty("--ratios", ratios.reduce((sum, ratio) => sum + ratio, 0));
+  prototypes.style.setProperty("--count", ratios.length);
+  if (!project.prototypes.length) {
+    prototypes.remove();
     article.querySelector(".prototype-label").remove();
   }
 

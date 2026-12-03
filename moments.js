@@ -2,7 +2,7 @@
 // Each one starts from an object that already exists and involves someone else.
 window.MOMENTS = [
   { time: "07:30", text: "Waking up" },
-  { time: "07:50", text: "Choosing what to wear" },
+  { time: "07:50", text: "Picking an outfit for the day" },
   { time: "08:00", text: "Making coffee" },
   { time: "08:10", text: "Having breakfast" },
   { time: "08:15", text: "Reading the paper" },
@@ -22,7 +22,7 @@ window.MOMENTS = [
   { time: "14:30", text: "Receiving feedback on a print" },
   { time: "15:30", text: "Being shown how to use a tool" },
   { time: "17:00", text: "Picking up a parcel" },
-  { time: "17:30", text: "Doing the shopping" },
+  { time: "17:30", text: "Going to the supermarket" },
   { time: "17:45", text: "Reading a label" },
   { time: "18:00", text: "Visiting an exhibition" },
   { time: "18:45", text: "Coming through the door" },
