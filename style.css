@@ -63,8 +63,8 @@ h1 {
 }
 
 .intro { margin-top: 1.5rem; font-size: clamp(1.25rem, 2vw, 1.75rem); }
-/* A pause between the title screen and the first moment of the day */
-.opening { margin-bottom: 15svh; }
+/* From the subtitle to the first moment: the same gap as between a moment and a project */
+.opening { margin-bottom: 2.75rem; }
 
 .closing h2 {
   font-size: clamp(2.75rem, 7vw, 8rem);
@@ -192,6 +192,18 @@ dl { margin-top: 1.5rem; max-width: 44em; display: grid; grid-template-columns: 
   dl, .closing p { font-size: 0.875rem; }
   dl { grid-template-columns: 1fr; }
   dd { margin-bottom: 0.5rem; }
+  /* Two horizontal recordings scroll sideways out to the screen edges, like the product shots */
+  .prototypes.wide {
+    width: auto;
+    margin: 0.5rem calc(var(--gutter) * -1) 0;
+    padding: 0 var(--gutter);
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-left: var(--gutter);
+    scrollbar-width: none;
+  }
+  .prototypes.wide::-webkit-scrollbar { display: none; }
+  .prototypes.wide .prototype { flex: none; width: 85%; scroll-snap-align: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {

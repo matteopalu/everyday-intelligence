@@ -115,6 +115,8 @@ function renderProject(project) {
   });
   prototypes.style.setProperty("--ratios", ratios.reduce((sum, ratio) => sum + ratio, 0));
   prototypes.style.setProperty("--count", ratios.length);
+  // Two horizontal recordings in one row would be tiny on a phone: there they scroll sideways like the product shots.
+  if (ratios.length > 1 && Math.max(...ratios) > 1) prototypes.classList.add("wide");
   if (!project.prototypes.length) {
     prototypes.remove();
     article.querySelector(".prototype-label").remove();
