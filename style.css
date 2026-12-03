@@ -15,15 +15,20 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: #0b1026;
+  /* Same colour as the bottom of the sky, so nothing shows if the sky is late to resize */
+  background: var(--sky-bottom, #1a2144);
   color: var(--ink);
   font: 400 1.0625rem/1.45 var(--font);
   transition: color 0.6s;
 }
 
+/* The sky is as tall as the screen with the address bar hidden (lvh). On mobile Chrome the
+   bar slides away while scrolling: a sky sized to the visible area would stretch and jump. */
 #sky {
   position: fixed;
-  inset: 0;
+  inset: 0 0 auto;
+  height: 100vh;
+  height: 100lvh;
   z-index: -1;
   background: linear-gradient(var(--sky-top, #0b1026), var(--sky-bottom, #1a2144));
 }
@@ -181,6 +186,8 @@ dl { margin-top: 1.5rem; max-width: 44em; display: grid; grid-template-columns: 
   .project { grid-template-columns: 1fr; min-height: 0; align-content: start; }
   .project > time { padding: 0 0 0.25rem; }
   .film { width: 100%; }
+  /* Details and credits a step below the main text, which is 18px on phones */
+  dl, .closing p { font-size: 0.875rem; }
   dl { grid-template-columns: 1fr; }
   dd { margin-bottom: 0.5rem; }
 }

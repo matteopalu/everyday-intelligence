@@ -1,6 +1,35 @@
 // Written by tools/build.py. Do not edit by hand.
 window.PROJECTS = [
   {
+    "id": "brewly",
+    "moment": "Making coffee",
+    "title": "Brewly",
+    "short": "A coffee machine that makes everyone the right coffee, in the order they leave home, and reminds them of the day ahead.",
+    "long": "Brewly is a smart capsule coffee machine that connects to your phone, notices when you actually get out of bed (not just snooze), and starts your morning by greeting you on its built-in display. An AI decides what to brew based on the time of day and how busy your day is, and learns your taste over time. While the coffee is made, the display shows your key reminders and the best public transport route with the exact time to leave. In a shared home, every member has their own profile, and when several people wake up at once, the machine queues the coffee by who needs to leave first.",
+    "person": "Gets out of bed and walks into the kitchen.",
+    "receives": "Access to all members' data about their alarms and plans for the day.",
+    "does": "Chooses the proper type of coffee based on the person's alarm time and daily tasks. Queues the members based on who leaves the house first. Sets the proper reminders (about filling the machine, public transport route to the destination and daily notes).",
+    "returns": "The right coffee, ready on time, with the day's reminders and the time to leave on the display.",
+    "names": "Natalija Simonovic, Stefani Pamukliyska",
+    "products": [
+      "projects/group-04/product-1.jpg",
+      "projects/group-04/product-2.jpg",
+      "projects/group-04/product-3.jpg"
+    ],
+    "time": "07:40",
+    "video": "projects/group-04/video.mp4",
+    "videoWebm": "projects/group-04/video.webm",
+    "poster": "projects/group-04/poster.jpg",
+    "prototypes": [
+      {
+        "src": "projects/group-04/prototype-1.mp4",
+        "width": 816,
+        "height": 400,
+        "poster": "projects/group-04/prototype-1.jpg"
+      }
+    ]
+  },
+  {
     "id": "smart-closet",
     "moment": "Picking an outfit for the day",
     "title": "Smart Closet",
@@ -18,6 +47,7 @@ window.PROJECTS = [
     ],
     "time": "07:50",
     "video": "projects/group-07/video.mp4",
+    "videoWebm": "projects/group-07/video.webm",
     "poster": "projects/group-07/poster.jpg",
     "prototypes": [
       {
@@ -29,30 +59,32 @@ window.PROJECTS = [
     ]
   },
   {
-    "id": "brewly",
-    "moment": "Making coffee",
-    "title": "Brewly",
-    "short": "A coffee machine that makes everyone the right coffee, in the order they leave home, and reminds them of the day ahead.",
-    "long": "Brewly is a smart capsule coffee machine that connects to your phone, notices when you actually get out of bed (not just snooze), and starts your morning by greeting you on its built-in display. An AI decides what to brew based on the time of day and how busy your day is, and learns your taste over time. While the coffee is made, the display shows your key reminders and the best public transport route with the exact time to leave. In a shared home, every member has their own profile, and when several people wake up at once, the machine queues the coffee by who needs to leave first.",
-    "person": "Gets out of bed and walks into the kitchen.",
-    "receives": "Access to all members' data about their alarms and plans for the day.",
-    "does": "Chooses the proper type of coffee based on the person's alarm time and daily tasks. Queues the members based on who leaves the house first. Sets the proper reminders (about filling the machine, public transport route to the destination and daily notes).",
-    "returns": "The right coffee, ready on time, with the day's reminders and the time to leave on the display.",
-    "names": "Natalija Simonovic, Stefani Pamukliyska",
+    "id": "keyminder",
+    "moment": "Leaving the house",
+    "title": "Keyminder",
+    "short": "A key holder that reminds you what to bring, based on your plans for the day.",
+    "long": "An AI-driven key holder with a screen and gesture control. When a key is removed or a finger presses the recognition panel, the screen shows the items the key owner needs to bring, based on their calendar, the weather and their habits. With hand gestures, the user can check the items to bring for different events.",
+    "person": "Takes the key from the key holder.",
+    "receives": "Which hook was lifted or a fingerprint, the person's calendar, the weather forecast and their habits.",
+    "does": "Recognises the person, lists the items they need to bring and checks whether they have taken them all.",
+    "returns": "A list on the screen of the items the person needs to bring.",
+    "names": "Keyi, Ayşe-Oya, Riccardo Andrea",
     "products": [
-      "projects/group-04/product-1.jpg",
-      "projects/group-04/product-2.jpg",
-      "projects/group-04/product-3.jpg"
+      "projects/group-03/product-1.jpg",
+      "projects/group-03/product-2.jpg",
+      "projects/group-03/product-3.jpg",
+      "projects/group-03/product-4.jpg"
     ],
-    "time": "08:00",
-    "video": "projects/group-04/video.mp4",
-    "poster": "projects/group-04/poster.jpg",
+    "time": "08:30",
+    "video": "projects/group-03/video.mp4",
+    "videoWebm": "projects/group-03/video.webm",
+    "poster": "projects/group-03/poster.jpg",
     "prototypes": [
       {
-        "src": "projects/group-04/prototype-1.mp4",
-        "width": 816,
-        "height": 400,
-        "poster": "projects/group-04/prototype-1.jpg"
+        "src": "projects/group-03/prototype-1.mp4",
+        "width": 1280,
+        "height": 720,
+        "poster": "projects/group-03/prototype-1.jpg"
       }
     ]
   },
@@ -80,8 +112,9 @@ window.PROJECTS = [
       "projects/group-02/product-10.jpg",
       "projects/group-02/product-11.jpg"
     ],
-    "time": "08:10",
+    "time": "12:45",
     "video": "projects/group-02/video.mp4",
+    "videoWebm": "projects/group-02/video.webm",
     "poster": "projects/group-02/poster.jpg",
     "prototypes": [
       {
@@ -95,62 +128,6 @@ window.PROJECTS = [
         "width": 1280,
         "height": 722,
         "poster": "projects/group-02/prototype-2.jpg"
-      }
-    ]
-  },
-  {
-    "id": "keyminder",
-    "moment": "Leaving the house",
-    "title": "Keyminder",
-    "short": "A key holder that reminds you what to bring, based on your plans for the day.",
-    "long": "An AI-driven key holder with a screen and gesture control. When a key is removed or a finger presses the recognition panel, the screen shows the items the key owner needs to bring, based on their calendar, the weather and their habits. With hand gestures, the user can check the items to bring for different events.",
-    "person": "Takes the key from the key holder.",
-    "receives": "Which hook was lifted or a fingerprint, the person's calendar, the weather forecast and their habits.",
-    "does": "Recognises the person, lists the items they need to bring and checks whether they have taken them all.",
-    "returns": "A list on the screen of the items the person needs to bring.",
-    "names": "Keyi, Ayşe-Oya, Riccardo Andrea",
-    "products": [
-      "projects/group-03/product-1.jpg",
-      "projects/group-03/product-2.jpg",
-      "projects/group-03/product-3.jpg",
-      "projects/group-03/product-4.jpg"
-    ],
-    "time": "08:30",
-    "video": "projects/group-03/video.mp4",
-    "poster": "projects/group-03/poster.jpg",
-    "prototypes": [
-      {
-        "src": "projects/group-03/prototype-1.mp4",
-        "width": 1280,
-        "height": 720,
-        "poster": "projects/group-03/prototype-1.jpg"
-      }
-    ]
-  },
-  {
-    "id": "cartquest",
-    "moment": "Going to the supermarket",
-    "title": "CartQuest",
-    "short": "A shopping trolley with a touchscreen that guides you through the supermarket, keeps you within budget and lets you pay without queuing.",
-    "long": "CartQuest is an AI-powered smart shopping trolley designed to make grocery shopping more efficient, affordable and engaging. Through an integrated touchscreen, it offers interactive navigation, budget optimisation, personalised product recommendations and contactless payment, transforming the traditional supermarket experience into a seamless and intuitive shopping journey.",
-    "person": "Unlocks the trolley with a QR code, sets a budget, follows the map on the screen and pays on the trolley.",
-    "receives": "The shopper's grocery list, spending budget, real-time location within the supermarket and selected products, combined with information about product prices, availability, shelf locations, discounts and current promotions.",
-    "does": "Estimates the total, suggests cheaper alternatives, plans the shortest route, ticks off products as they go in and suggests related offers.",
-    "returns": "On the trolley's screen: an arcade-style map of the shop, the running total, cheaper alternatives and offers. Payment happens on the trolley.",
-    "names": "Zina Fares, Xinbo Li, Jifeng Zhan",
-    "products": [
-      "projects/group-06/product-1.jpg",
-      "projects/group-06/product-2.jpg"
-    ],
-    "time": "17:30",
-    "video": "projects/group-06/video.mp4",
-    "poster": "projects/group-06/poster.jpg",
-    "prototypes": [
-      {
-        "src": "projects/group-06/prototype-1.mp4",
-        "width": 1280,
-        "height": 720,
-        "poster": "projects/group-06/prototype-1.jpg"
       }
     ]
   },
@@ -174,8 +151,9 @@ window.PROJECTS = [
       "projects/group-05/product-6.jpg",
       "projects/group-05/product-7.jpg"
     ],
-    "time": "19:05",
+    "time": "17:30",
     "video": "projects/group-05/video.mp4",
+    "videoWebm": "projects/group-05/video.webm",
     "poster": "projects/group-05/poster.jpg",
     "prototypes": [
       {
@@ -189,6 +167,34 @@ window.PROJECTS = [
         "width": 858,
         "height": 1494,
         "poster": "projects/group-05/prototype-2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "cartquest",
+    "moment": "Going to the supermarket",
+    "title": "CartQuest",
+    "short": "A shopping trolley with a touchscreen that guides you through the supermarket, keeps you within budget and lets you pay without queuing.",
+    "long": "CartQuest is an AI-powered smart shopping trolley designed to make grocery shopping more efficient, affordable and engaging. Through an integrated touchscreen, it offers interactive navigation, budget optimisation, personalised product recommendations and contactless payment, transforming the traditional supermarket experience into a seamless and intuitive shopping journey.",
+    "person": "Unlocks the trolley with a QR code, sets a budget, follows the map on the screen and pays on the trolley.",
+    "receives": "The shopper's grocery list, spending budget, real-time location within the supermarket and selected products, combined with information about product prices, availability, shelf locations, discounts and current promotions.",
+    "does": "Estimates the total, suggests cheaper alternatives, plans the shortest route, ticks off products as they go in and suggests related offers.",
+    "returns": "On the trolley's screen: an arcade-style map of the shop, the running total, cheaper alternatives and offers. Payment happens on the trolley.",
+    "names": "Zina Fares, Xinbo Li, Jifeng Zhan",
+    "products": [
+      "projects/group-06/product-1.jpg",
+      "projects/group-06/product-2.jpg"
+    ],
+    "time": "18:30",
+    "video": "projects/group-06/video.mp4",
+    "videoWebm": "projects/group-06/video.webm",
+    "poster": "projects/group-06/poster.jpg",
+    "prototypes": [
+      {
+        "src": "projects/group-06/prototype-1.mp4",
+        "width": 1280,
+        "height": 720,
+        "poster": "projects/group-06/prototype-1.jpg"
       }
     ]
   },
@@ -209,6 +215,7 @@ window.PROJECTS = [
     ],
     "time": "21:00",
     "video": "projects/group-01/video.mp4",
+    "videoWebm": "projects/group-01/video.webm",
     "poster": "projects/group-01/poster.jpg",
     "prototypes": [
       {

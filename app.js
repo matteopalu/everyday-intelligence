@@ -30,6 +30,17 @@ function clone(templateId) {
   return document.getElementById(templateId).content.firstElementChild.cloneNode(true);
 }
 
+// WebM first, MP4 as fallback: the browser plays the first source it supports.
+function setSources(video, webm, mp4) {
+  [[webm, "video/webm"], [mp4, "video/mp4"]].forEach(([src, type]) => {
+    if (!src) return;
+    const source = document.createElement("source");
+    source.src = src;
+    source.type = type;
+    video.append(source);
+  });
+}
+
 function setTime(element, time) {
   element.textContent = time;
   element.dateTime = time;
@@ -67,7 +78,7 @@ function renderProject(project) {
   });
 
   if (project.video) {
-    video.src = project.video;
+    setSources(video, project.videoWebm, project.video);
     video.poster = project.poster;
     video.muted = true; // the attribute alone is not enough for autoplay on a cloned element
     video.setAttribute("aria-label", `Video of ${project.title}`);
@@ -89,10 +100,10 @@ function renderProject(project) {
   // Prototype videos keep their own proportions (screen recordings can be vertical).
   // The row knows the sum of the ratios so that two videos share the same height.
   const ratios = project.prototypes.map(({ width, height }) => width / height || 16 / 9);
-  project.prototypes.forEach(({ src, poster }, index) => {
+  project.prototypes.forEach(({ src, webm, poster }, index) => {
     const prototype = document.createElement("video");
     prototype.className = "prototype";
-    prototype.src = src;
+    setSources(prototype, webm, src);
     if (poster) prototype.poster = poster;
     prototype.controls = true;
     prototype.playsInline = true;
